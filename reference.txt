@@ -1,0 +1,114 @@
+React Hooks and State Management Used in This Project
+====================================================
+
+1. useState Hook
+----------------
+Used for managing component state such as:
+- Counter increment/decrement
+- Toggle ON/OFF
+- Form input handling
+- Dynamic UI updates
+
+Example:
+const [count, setCount] = useState(0);
+
+----------------------------------------------------
+
+2. useEffect Hook
+-----------------
+Used for handling side effects such as:
+- Fetching API data
+- Running code on component load
+- Updating when dependencies change
+
+Examples Included:
+- useEffect with empty dependency array
+- useEffect with dependencies
+- Multiple useEffect examples
+
+Example:
+useEffect(() => {
+   fetchData();
+}, []);
+
+----------------------------------------------------
+
+3. Props (Parent to Child)
+--------------------------
+Used for passing data from parent components to child components.
+
+Examples:
+- Sending text/data to child component
+- Reusable components with props
+
+----------------------------------------------------
+
+4. Props (Child to Parent)
+--------------------------
+Used for sending data from child component back to parent using callback functions.
+
+Example:
+- Passing input/data from child to parent component
+
+----------------------------------------------------
+
+5. Conditional Rendering
+------------------------
+Used for displaying UI conditionally.
+
+Methods Used:
+- Ternary Operator
+- Short Circuit Operator
+- If/Else Rendering
+- Element Variables
+
+----------------------------------------------------
+
+6. API Fetching
+---------------
+Used for retrieving and displaying data from APIs.
+
+Methods Used:
+- fetch()
+- Handling async operations
+- Rendering fetched data
+
+----------------------------------------------------
+
+7. CRUD Operations
+------------------
+Basic server interaction examples:
+- Add User
+- Fetch Data
+- Display Server Data
+
+----------------------------------------------------
+
+8. Routing Layout Structure
+---------------------------
+Used layout components for organizing routes and sections:
+- Fetch Layout
+- UseEffect Layout
+- Conditional Layout
+
+----------------------------------------------------
+
+9. State Management Concepts Practiced
+--------------------------------------
+- Local Component State
+- State Updates
+- State Lifting
+- Data Flow Between Components
+- Dynamic Rendering
+- Event Handling
+
+----------------------------------------------------
+
+Technologies Used
+-----------------
+- React
+- Vite
+- JavaScript
+- Bootstrap
+- React Hooks
+- Fetch API
